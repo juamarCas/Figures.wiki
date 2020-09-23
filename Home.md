@@ -11,14 +11,13 @@ The tools used to make this application are GLEW and GLFW, in order to use OpenG
 #### GLEW
 Is an open-source cross-platform C/C++ extension library. This library provides run-time mechanisms for determining which OpenGL extensions are supported on the target platform.<br/>  
 
-
-[GLEW] (http://glew.sourceforge.net/)
+[GLEW](http://glew.sourceforge.net/)
 
 #### GLFW 
 Is an open-source multi-platform library for OpenGL, OpenGL ES, and Vulkan development on the desktop. It provides a simple API for creating windows, contexts, and surface, receiving input and events.<br/> 
 
 
-[GLFW] (https://www.glfw.org/)
+[GLFW](https://www.glfw.org/)
 
 #### OpenGL
 The version of OpenGL which this application was made in OpenGL 4.6.
