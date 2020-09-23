@@ -1,7 +1,7 @@
 # Documentation
 
 ## Abstract
-This is a graphic application made with OpenGL in C++ where you will see a figure with color and animation that the user defines.
+This is a graphic application made with OpenGL and C++ where you will see a figure with color and animation that the user defines.
 
 ## Code design
 
